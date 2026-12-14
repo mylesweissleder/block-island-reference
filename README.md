@@ -33,7 +33,7 @@ Full-resolution originals exist and can be supplied on request.
 | `07-natural-environment/` | Mohegan Bluffs panorama and stairs, Southeast Light full view, North Light / Sachem Pond, hydrangeas (5 photos) |
 | `08-transportation/` | A 7-second 2016 dashcam clip down a dirt road (1 video). More driving reference in `10-gopro-timelapse-drive/` |
 | `10-gopro-timelapse-drive/` | The town drive, summer 2018: a GoPro shot it in 1-second timelapse photo mode, so it exists as frames, not a video file. A stitched video and key frames land here as they are finished. The full 300-frame set (904 MB) is archived offline; ask for specific frame ranges if needed |
-| `11-pocket-island/` | Pocket Block Island: the complete source of the 3D storybook miniature, plus the raw geographic data it is built from (Overture Maps / OpenStreetMap GeoJSON and elevation tiles), build scripts, and measured notes on the Water Street placements. See its README |
+| `11-pocket-island/` | Complete source and geographic data for Pocket Block Island, a storybook-style 3D miniature of the whole island: the page itself, its three build scripts, and the raw map extracts it was built from (Overture Maps / OpenStreetMap building footprints, road segments, water, land, infrastructure, plus Terrain Tiles elevation). See its own README inside the folder |
 
 Full per-photo details (dates, what each frame shows, known coverage gaps)
 are in `MANIFEST.md` and `SORTED.md` in this repository.
@@ -41,6 +41,28 @@ are in `MANIFEST.md` and `SORTED.md` in this repository.
 Known gaps, stated plainly: no clean colour daytime full facade of the
 National Hotel, no ferry terminal exterior, no moped or taxi close-ups,
 no Great Salt Pond landscape. Do not invent these; ask for them.
+
+## Using the Pocket Island data (folder 11)
+
+The `11-pocket-island/data/overture/` extracts are the most precise
+machine-readable geography in this library: 2,802 building footprints,
+1,474 road and path segments, water, land, and infrastructure layers in
+plain WGS84 GeoJSON, reusable in any GIS or game tool. Its measurements
+already confirm the owner's National Hotel correction below (the OSM
+footprint sits 9.2 m from the Dodge/Water corner).
+
+Two warnings from that folder's own accuracy notes, which govern here:
+
+- **Do not place anything from the `place` layer.** Its points are
+  measurably wrong (a "Southeast Lighthouse" point sits on Water Street,
+  about 2.4 km from the lighthouse). Place from the building, segment,
+  water, and land layers, and check against the photographs, which
+  outrank everything.
+- **Licence:** the map data is ODbL (ESA WorldCover layer CC BY 4.0,
+  places CDLA Permissive). Anything that ships this data or a dataset
+  derived from it needs the attribution line in folder 11's README, and
+  ODbL share-alike applies to derived databases. Fine as reference;
+  read the terms before shipping a modified dataset in a product.
 
 ## Ground-truth corrections (from the owner, Dec 13, 2026)
 
