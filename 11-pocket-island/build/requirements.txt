@@ -1,0 +1,6 @@
+# versions used to build the committed data (December 2026)
+numpy==2.5.3
+pillow==13.0.0.post1
+shapely==2.2.0
+pyarrow==26.0.1
+s3fs==2026.9.0

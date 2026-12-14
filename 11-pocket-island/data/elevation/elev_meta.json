@@ -1,0 +1,15 @@
+{
+ "source": "AWS Terrain Tiles, terrarium encoding",
+ "zoom": 13,
+ "tile_x0": 2466,
+ "tile_y0": 3063,
+ "tiles_x": 3,
+ "tiles_y": 5,
+ "shape_rows_cols": [
+  1280,
+  768
+ ],
+ "units": "metres",
+ "min_m": -2.09,
+ "max_m": 61.98
+}

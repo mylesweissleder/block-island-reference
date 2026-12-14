@@ -33,6 +33,7 @@ Full-resolution originals exist and can be supplied on request.
 | `07-natural-environment/` | Mohegan Bluffs panorama and stairs, Southeast Light full view, North Light / Sachem Pond, hydrangeas (5 photos) |
 | `08-transportation/` | A 7-second 2016 dashcam clip down a dirt road (1 video). More driving reference in `10-gopro-timelapse-drive/` |
 | `10-gopro-timelapse-drive/` | The town drive, summer 2018: a GoPro shot it in 1-second timelapse photo mode, so it exists as frames, not a video file. A stitched video and key frames land here as they are finished. The full 300-frame set (904 MB) is archived offline; ask for specific frame ranges if needed |
+| `11-pocket-island/` | Pocket Block Island: the complete source of the 3D storybook miniature, plus the raw geographic data it is built from (Overture Maps / OpenStreetMap GeoJSON and elevation tiles), build scripts, and measured notes on the Water Street placements. See its README |
 
 Full per-photo details (dates, what each frame shows, known coverage gaps)
 are in `MANIFEST.md` and `SORTED.md` in this repository.
